@@ -1,1 +1,0 @@
-This is How to setup an enviroment 
